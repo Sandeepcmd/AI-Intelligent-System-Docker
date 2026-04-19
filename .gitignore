@@ -1,0 +1,31 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build artifacts
+dist/
+frontend/dist/
+build/
+backend/uploads/
+
+# IDE files
+.vscode/
+
+# Sensitive data
+.env
+*.env
+backend/.env
+
+# Custom exclusions requested by user
+DEPLOYMENT.md
+
+# Log files
+*.log
+backend/last_error.txt
+backend/test_err*.txt
+backend/test_flow.js
+
+# OS-specific files
+.DS_Store
+Thumbs.db
